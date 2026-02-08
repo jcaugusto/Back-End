@@ -1,0 +1,84 @@
+.nome {
+      background-color: #708090;
+      border-radius:  50px;
+      border: 10px solid #708090;
+      padding: 10px 150px;
+      font-size: 30px;
+      text-shadow: 0px 2px 4px #1C1C1C;
+  
+}
+
+.contato{
+    background-color: #708090;
+    border-radius: 50px;
+    border: 10px solid #708090;
+    padding: 10px 150px;
+    font-size: 20px;
+    text-shadow: 0px 2px 4px #1C1C1C;
+}
+.educação {
+    background-color: #708090;
+    border-radius: 50px;
+    border: 10px solid #708090;
+    padding: 10px 150px;
+    font-size: 20px;
+    text-shadow: 0px 2px 4px #1C1C1C;
+
+}
+
+.experiencia{
+    background-color: #708090;
+    border-radius: 50px;
+    border: 10px solid #708090;
+    padding: 10px 150px;
+    font-size: 20px;
+    text-shadow: 0px 2px 4px #1C1C1C;
+}
+
+.cursos{
+    background-color: #708090;
+    border-radius: 50px;
+    border: 10px solid #708090;
+    padding: 10px 150px;
+    font-size: 20px;
+    text-shadow: 0px 2px 4px #1C1C1C;
+}
+
+p {
+   border: 20px;
+   margin: 20px;
+   color: #1C1C1C;
+   font-size: 14px;
+   text-shadow: 0px 2px 3px #1C1C1C;
+  
+
+}
+
+
+li {
+    border-radius: 10px;
+    margin-left: 10px;
+    font-size: 15px;
+    text-shadow: 0px 2px 3px #1C1C1C;
+}
+
+.função{
+    margin: 20px;
+    border: 20px;
+    text-shadow: 0px 2px 4px #1C1C1C;
+}
+
+a{
+    color: #1C1C1C;
+    text-shadow: 0px 2px 4px #1C1C1C;
+}
+
+a:hover{
+    color: #00bfff;
+
+}
+
+a:visited{
+    color:#D2691e;
+}
+
